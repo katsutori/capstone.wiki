@@ -5,7 +5,7 @@ Broke and Hangry is a clone of NYT Times Recipes.
 ## [Database Schema](https://github.com/katsutori/capstone/wiki/Database-Schema)
 Schema of the PostgreSQL database
 
-## [Feature List](https://github.com/katsutori/capstone/wiki/MVP-Feature-List)
+## [MVP Feature List](https://github.com/katsutori/capstone/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product
 
 ## [User Stories](https://github.com/katsutori/capstone/wiki/User-Stories)
