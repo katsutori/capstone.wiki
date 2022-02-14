@@ -16,7 +16,7 @@
 * Logged in users can read, edit, or delete their reviews.
 * Logged in users can add ratings to their reviews.
 
-## 4. Add Photos (feature)
+## 4. Add Photos 
 * Logged in users can add photos to their own recipes, as well as others recipes
 * Logged in users can delete their own photos
 
