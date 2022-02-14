@@ -41,7 +41,7 @@
 | id            | integer       | not null, primary key  | 
 | name         | string(50)       | not null, unique | 
 
-# Categories
+# Ingredients
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
