@@ -47,6 +47,13 @@
 | id            | integer       | not null, primary key  | 
 | name         | string(50)       | not null, unique | 
 
+# Steps
+| Column Name   | Data Type     | Details |
+| ------------- | ------------- | ------------- |
+| id            | integer       | not null, primary key  | 
+| step         | integer       | not null, unique | 
+| description         | string(50)       | not null, unique | 
+
 # Photos
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
@@ -71,14 +78,5 @@
 * `recipe_id` references `recipes` table
 * `category_id` references `categories` table
 
-# Recipes_Ingredients
-| Column Name   | Data Type     | Details |
-| ------------- | ------------- | ------------- |
-| id            | integer       | not null, primary key  | 
-| recipe_id            | integer       | not null, foreign key  | 
-| category_id            | integer       | not null, foreign key  | 
 
-* `recipe_id` references `recipes` table
-* `ingredient_id` references `ingredients` table
-
-![dbschema](https://whelp.s3.amazonaws.com/Broke+and+Hangry.png)
+![dbschema](https://whelp.s3.amazonaws.com/Broke+and+Hangry+(1).png)
