@@ -26,7 +26,7 @@
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
 | rating         | integer        | not null | 
-| description      | string    | not null |
+| review      | string    | not null |
 | user_id | integer       | not null, foreign key  |
 | recipe_id | integer       | not null, foreign key |
 | created_at	| datetime	| not null  |
