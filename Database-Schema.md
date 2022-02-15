@@ -47,6 +47,7 @@
 | id            | integer       | not null, primary key  | 
 | name         | string(50)       | not null, unique |
 | recipe_id | integer       | not null, foreign key | 
+* `recipe_id` references `recipes` table
 
 # Steps
 | Column Name   | Data Type     | Details |
@@ -55,6 +56,7 @@
 | step         | integer       | not null, unique | 
 | description         | string(50)       | not null, unique | 
 | recipe_id | integer       | not null, foreign key |
+* `recipe_id` references `recipes` table
 
 # Photos
 | Column Name   | Data Type     | Details |
