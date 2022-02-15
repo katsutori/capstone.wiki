@@ -45,7 +45,8 @@
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
-| name         | string(50)       | not null, unique | 
+| name         | string(50)       | not null, unique |
+| recipe_id | integer       | not null, foreign key | 
 
 # Steps
 | Column Name   | Data Type     | Details |
@@ -53,6 +54,7 @@
 | id            | integer       | not null, primary key  | 
 | step         | integer       | not null, unique | 
 | description         | string(50)       | not null, unique | 
+| recipe_id | integer       | not null, foreign key |
 
 # Photos
 | Column Name   | Data Type     | Details |
