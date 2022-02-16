@@ -73,4 +73,4 @@
 * `category_id` references `categories` table
 
 
-![dbschema](https://whelp.s3.amazonaws.com/Broke+and+Hangry+(1).png)
+![dbschema](https://whelp.s3.amazonaws.com/Broke+and+Hangry+(2).png)
