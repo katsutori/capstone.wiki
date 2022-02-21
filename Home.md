@@ -19,7 +19,7 @@ General proposed design of Broke and Hangry
 ## [Frontend Routes](https://github.com/katsutori/capstone/wiki/Frontend-Routes)
 Routes that return an HTML page that the user can interact with
 
-## [API Documentation]()
+## [API Documentation](https://github.com/katsutori/capstone/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
 
