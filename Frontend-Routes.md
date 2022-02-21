@@ -18,6 +18,7 @@ If the user IS logged in, they will be redirected to a "/" view exclusively for 
 
   * `GET /recipes/:id`
   * `GET /recipes/new`
+  * `GET /recipes/:id/edit`
   * `GET /recipes/:id/photos/upload`
   * `GET /search/query`
   * `GET /categories/:id/`
@@ -25,6 +26,7 @@ If the user IS logged in, they will be redirected to a "/" view exclusively for 
 
 ### `/recipes/:id`
 
-Allow users to view a specific recipe that displays images, reviews, ingredients, and other relevant recipe information
+Allow logged-in users to view a specific recipe that displays images, reviews, ingredients, and other relevant recipe information. This page view also allows users to CRUD ingredients, reviews, and photos (CR) under their ownership.
 
-
+### `/recipes/new`
+Allow logged-in users to add new recipes, place those recipes into categories, and optionally add ingredients to those recipes.
