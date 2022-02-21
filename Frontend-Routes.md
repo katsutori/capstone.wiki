@@ -26,7 +26,19 @@ If the user IS logged in, they will be redirected to a "/" view exclusively for 
 
 ### `/recipes/:id`
 
-Allow logged-in users to view a specific recipe that displays images, reviews, ingredients, and other relevant recipe information. This page view also allows users to CRUD ingredients, reviews, and photos (CR) under their ownership.
+Allows logged-in users to view a specific recipe that displays images, reviews, ingredients, and other relevant recipe information. This page view also allows users to CRUD ingredients, reviews, and photos (CR) under their ownership.
 
 ### `/recipes/new`
-Allow logged-in users to add new recipes, place those recipes into categories, and optionally add ingredients to those recipes.
+Allows logged-in users to add new recipes, place those recipes into categories, and optionally add ingredients to those recipes.
+
+### `/recipes/:id/edit`
+Allows logged-in users to edit recipes under their ownership.
+
+### `/recipes/:id/photos/upload`
+Allows logged-in users to add a photo to a recipe under their ownership.
+
+### `/search/query`
+Allows logged-in users to search for recipes by name.
+
+### `/categories/:id`
+Allows logged-in users to view recipes by categories.
