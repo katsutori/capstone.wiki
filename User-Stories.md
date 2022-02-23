@@ -98,3 +98,6 @@
 - As a logged in user, I would like to filter the Recipes by category
     * So that I can see a list of Recipes that match the type of food that I am interested in
     * If no recipes exists in a category that I am searching in, I want the application to let me know that none exists and suggests that I add to said category
+
+### Responsive Design
+- As a user, I would like to use this application on any mobile device and its design shifts to accomdate for such viewing
